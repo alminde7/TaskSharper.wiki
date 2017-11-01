@@ -1,2 +1,2 @@
-*[[Home]]
- *[[sdfg]]
+* [[Home]]
+  * [[sdfg]]
